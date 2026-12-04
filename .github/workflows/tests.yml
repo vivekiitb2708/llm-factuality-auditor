@@ -18,3 +18,10 @@ jobs:
       - run: python auditor.py --output report.json
       - name: Verify benchmark
         run: python -c "import json; s=json.load(open('report.json'))['summary']; assert s['cases']==s['label_correct']==s['citation_correct']==72, s"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify browser audit and report parity
+        run: node web/test.js
+      - name: Verify Python report against committed reference
+        run: python -c "import json; assert json.load(open('report.json', encoding='utf-8')) == json.load(open('data/reference_report.json', encoding='utf-8'))"
