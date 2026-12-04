@@ -1,5 +1,7 @@
 # LLM Hallucination & Factuality Auditor
 
+[![Python Tests](https://github.com/vivekiitb2708/llm-factuality-auditor/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/llm-factuality-auditor/actions/workflows/tests.yml)
+
 An AI-assisted educational benchmark for auditing structured numerical claims against cited evidence. It separates evidence support from citation integrity and reports correctness and a confusion matrix. No API keys or third-party packages are required.
 
 ## Quick start
@@ -51,7 +53,12 @@ python auditor.py --sources custom_sources.json --benchmark custom_cases.json --
 The output includes per-case labels, per-citation statuses, supporting and contradicting IDs, label accuracy, citation accuracy and a confusion matrix (rows expected, columns predicted). An empty dataset has null accuracy. Benchmark correctness is measured against supplied expected labels, not external truth.
 
 ## Local verification
-The included reference run scores 72/72 on both label and citation status. The 25 automated tests cover invalid inputs, unknown/irrelevant/missing citations, mixed citations, conflicting evidence, case normalization, unit mismatch, reproducibility, scoring and CLI output. Conflicting claims are exercised in unit tests, not in the 72-case benchmark. CI is configured but its remote execution is not yet verified.
+The included reference run scores 72/72 on both label and citation status. The 25 automated tests cover invalid inputs, unknown/irrelevant/missing citations, mixed citations, conflicting evidence, case normalization, unit mismatch, reproducibility, scoring and CLI output. Conflicting claims are exercised in unit tests, not in the 72-case benchmark. CI is configured but its Windows and Ubuntu runs have passed.
 
 ## Limitations and contributions
 This is a deterministic structured-data auditor, not a general natural-language fact checker. It does not retrieve web pages, validate URLs or source credibility, extract claims from prose, resolve dates or conflicting source quality, detect semantic entailment, or score actual LLM outputs. Numeric values are matched exactly using Python numeric equality. The synthetic expected labels were generated alongside the cases and reflect the rule design; 100% agreement is a regression check, not empirical hallucination-detection accuracy. Initial implementation, data and documentation were AI-assisted. Independently validate the cases, add your own evidence and document personal contributions before using this project as a portfolio claim.
+
+
+## Continuous integration
+
+All 25 tests and 72 synthetic claim/citation cases passed on both Windows and Ubuntu. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
