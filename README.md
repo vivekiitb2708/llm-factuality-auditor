@@ -1,8 +1,57 @@
 # LLM Hallucination & Factuality Auditor
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_FactLab-0D9488?style=for-the-badge)](https://vivekiitb2708.github.io/llm-factuality-auditor/web/)
+
 [![Python Tests](https://github.com/vivekiitb2708/llm-factuality-auditor/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/llm-factuality-auditor/actions/workflows/tests.yml)
 
 An AI-assisted educational benchmark for auditing structured numerical claims against cited evidence. It separates evidence support from citation integrity and reports correctness and a confusion matrix. No API keys or third-party packages are required.
+
+## FactLab — animated evidence intelligence workspace
+
+**72 constructed claims · 12 fictional source records · 4 domains**
+
+FactLab provides an interactive claim editor, independent evidence and citation verdicts, a searchable evidence library, per-citation explanations, a confusion matrix, animated distribution charts, a filterable benchmark explorer and downloadable audit JSON. A clearly identified extra fictional source permits conflicting-evidence experiments outside the original dataset.
+
+### Launch locally
+
+From the repository root:
+
+```sh
+python -m http.server 8001 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/). For public hosting, enable GitHub Pages from main / (root) in Settings → Pages. The Live Demo badge points to the site once deployed.
+
+### Benchmark results
+
+| Metric | Constructed reference run |
+|---|---:|
+| Claim label agreement | 72/72 |
+| Citation status agreement | 72/72 |
+| Supported | 12 |
+| Contradicted | 12 |
+| Insufficient evidence | 48 |
+| Conflicting | 0 |
+
+These are deterministic regression results, not measured LLM hallucination-detection accuracy.
+
+### Architecture
+
+```mermaid
+flowchart LR
+ A[Structured claim] --> C[Cited fact matching]
+ B[Fictional sources] --> C
+ C --> D[Claim verdict]
+ C --> E[Citation integrity]
+ D --> F[Audit report]
+ E --> F
+ F --> G[Interactive evidence dashboard]
+```
+
+The browser runs the audit locally, without API keys or a backend. The dark responsive interface includes animated orbital graphics, chart transitions, entry animations and reduced-motion support. Python remains authoritative: the browser uses lowercasing rather than full Unicode casefold and finite IEEE-754 numbers rather than arbitrary precision integers. Citation IDs identify fictional records, not validated real-world URLs.
+
+Run `node web/test.js` with Node.js 22 to verify all 72 claim and citation outcomes, full report parity and negative cases. The enhanced CI checks Python and JavaScript on Windows and Ubuntu. Automated browser interaction testing is not included.
+
 
 ## Quick start
 Python 3.10+:
