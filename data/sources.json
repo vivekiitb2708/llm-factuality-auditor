@@ -1,0 +1,170 @@
+[
+  {
+    "id": "S01",
+    "category": "science",
+    "text": "Sample Alpha: boiling point is 100 °C.",
+    "facts": [
+      {
+        "entity": "Sample Alpha",
+        "attribute": "boiling point",
+        "value": 100,
+        "unit": "°C"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S02",
+    "category": "science",
+    "text": "Sample Beta: mass is 42 g.",
+    "facts": [
+      {
+        "entity": "Sample Beta",
+        "attribute": "mass",
+        "value": 42,
+        "unit": "g"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S03",
+    "category": "science",
+    "text": "Sample Gamma: density is 2.7 g/cm3.",
+    "facts": [
+      {
+        "entity": "Sample Gamma",
+        "attribute": "density",
+        "value": 2.7,
+        "unit": "g/cm3"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S04",
+    "category": "finance",
+    "text": "Company Alder: revenue is 120 million USD.",
+    "facts": [
+      {
+        "entity": "Company Alder",
+        "attribute": "revenue",
+        "value": 120,
+        "unit": "million USD"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S05",
+    "category": "finance",
+    "text": "Company Birch: operating margin is 18 %.",
+    "facts": [
+      {
+        "entity": "Company Birch",
+        "attribute": "operating margin",
+        "value": 18,
+        "unit": "%"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S06",
+    "category": "finance",
+    "text": "Company Cedar: cash balance is 35 million USD.",
+    "facts": [
+      {
+        "entity": "Company Cedar",
+        "attribute": "cash balance",
+        "value": 35,
+        "unit": "million USD"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S07",
+    "category": "operations",
+    "text": "Warehouse Delta: inventory is 240 units.",
+    "facts": [
+      {
+        "entity": "Warehouse Delta",
+        "attribute": "inventory",
+        "value": 240,
+        "unit": "units"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S08",
+    "category": "operations",
+    "text": "Warehouse Echo: delivery time is 4 days.",
+    "facts": [
+      {
+        "entity": "Warehouse Echo",
+        "attribute": "delivery time",
+        "value": 4,
+        "unit": "days"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S09",
+    "category": "operations",
+    "text": "Warehouse Foxtrot: capacity is 600 units.",
+    "facts": [
+      {
+        "entity": "Warehouse Foxtrot",
+        "attribute": "capacity",
+        "value": 600,
+        "unit": "units"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S10",
+    "category": "technology",
+    "text": "Device Iris: battery capacity is 4500 mAh.",
+    "facts": [
+      {
+        "entity": "Device Iris",
+        "attribute": "battery capacity",
+        "value": 4500,
+        "unit": "mAh"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S11",
+    "category": "technology",
+    "text": "Device Jade: memory is 16 GB.",
+    "facts": [
+      {
+        "entity": "Device Jade",
+        "attribute": "memory",
+        "value": 16,
+        "unit": "GB"
+      }
+    ],
+    "synthetic": true
+  },
+  {
+    "id": "S12",
+    "category": "technology",
+    "text": "Device Kite: storage is 512 GB.",
+    "facts": [
+      {
+        "entity": "Device Kite",
+        "attribute": "storage",
+        "value": 512,
+        "unit": "GB"
+      }
+    ],
+    "synthetic": true
+  }
+]
