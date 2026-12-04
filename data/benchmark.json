@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "C001",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Alpha",
+      "attribute": "boiling point",
+      "value": 100,
+      "unit": "°C"
+    },
+    "citations": [
+      "S01"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C002",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Alpha",
+      "attribute": "boiling point",
+      "value": 101,
+      "unit": "°C"
+    },
+    "citations": [
+      "S01"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C003",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Alpha",
+      "attribute": "warranty period",
+      "value": 100,
+      "unit": "°C"
+    },
+    "citations": [
+      "S01"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C004",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Alpha",
+      "attribute": "boiling point",
+      "value": 100,
+      "unit": "°C"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C005",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Alpha",
+      "attribute": "boiling point",
+      "value": 100,
+      "unit": "°C"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C006",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Alpha",
+      "attribute": "boiling point",
+      "value": 100,
+      "unit": "°C"
+    },
+    "citations": [
+      "S02"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C007",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Beta",
+      "attribute": "mass",
+      "value": 42,
+      "unit": "g"
+    },
+    "citations": [
+      "S02"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C008",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Beta",
+      "attribute": "mass",
+      "value": 43,
+      "unit": "g"
+    },
+    "citations": [
+      "S02"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C009",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Beta",
+      "attribute": "warranty period",
+      "value": 42,
+      "unit": "g"
+    },
+    "citations": [
+      "S02"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C010",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Beta",
+      "attribute": "mass",
+      "value": 42,
+      "unit": "g"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C011",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Beta",
+      "attribute": "mass",
+      "value": 42,
+      "unit": "g"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C012",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Beta",
+      "attribute": "mass",
+      "value": 42,
+      "unit": "g"
+    },
+    "citations": [
+      "S03"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C013",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Gamma",
+      "attribute": "density",
+      "value": 2.7,
+      "unit": "g/cm3"
+    },
+    "citations": [
+      "S03"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C014",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Gamma",
+      "attribute": "density",
+      "value": 3.7,
+      "unit": "g/cm3"
+    },
+    "citations": [
+      "S03"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C015",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Gamma",
+      "attribute": "warranty period",
+      "value": 2.7,
+      "unit": "g/cm3"
+    },
+    "citations": [
+      "S03"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C016",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Gamma",
+      "attribute": "density",
+      "value": 2.7,
+      "unit": "g/cm3"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C017",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Gamma",
+      "attribute": "density",
+      "value": 2.7,
+      "unit": "g/cm3"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C018",
+    "category": "science",
+    "claim": {
+      "entity": "Sample Gamma",
+      "attribute": "density",
+      "value": 2.7,
+      "unit": "g/cm3"
+    },
+    "citations": [
+      "S04"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C019",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Alder",
+      "attribute": "revenue",
+      "value": 120,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S04"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C020",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Alder",
+      "attribute": "revenue",
+      "value": 121,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S04"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C021",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Alder",
+      "attribute": "warranty period",
+      "value": 120,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S04"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C022",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Alder",
+      "attribute": "revenue",
+      "value": 120,
+      "unit": "million USD"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C023",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Alder",
+      "attribute": "revenue",
+      "value": 120,
+      "unit": "million USD"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C024",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Alder",
+      "attribute": "revenue",
+      "value": 120,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S05"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C025",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Birch",
+      "attribute": "operating margin",
+      "value": 18,
+      "unit": "%"
+    },
+    "citations": [
+      "S05"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C026",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Birch",
+      "attribute": "operating margin",
+      "value": 19,
+      "unit": "%"
+    },
+    "citations": [
+      "S05"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C027",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Birch",
+      "attribute": "warranty period",
+      "value": 18,
+      "unit": "%"
+    },
+    "citations": [
+      "S05"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C028",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Birch",
+      "attribute": "operating margin",
+      "value": 18,
+      "unit": "%"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C029",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Birch",
+      "attribute": "operating margin",
+      "value": 18,
+      "unit": "%"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C030",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Birch",
+      "attribute": "operating margin",
+      "value": 18,
+      "unit": "%"
+    },
+    "citations": [
+      "S06"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C031",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Cedar",
+      "attribute": "cash balance",
+      "value": 35,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S06"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C032",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Cedar",
+      "attribute": "cash balance",
+      "value": 36,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S06"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C033",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Cedar",
+      "attribute": "warranty period",
+      "value": 35,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S06"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C034",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Cedar",
+      "attribute": "cash balance",
+      "value": 35,
+      "unit": "million USD"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C035",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Cedar",
+      "attribute": "cash balance",
+      "value": 35,
+      "unit": "million USD"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C036",
+    "category": "finance",
+    "claim": {
+      "entity": "Company Cedar",
+      "attribute": "cash balance",
+      "value": 35,
+      "unit": "million USD"
+    },
+    "citations": [
+      "S07"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C037",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Delta",
+      "attribute": "inventory",
+      "value": 240,
+      "unit": "units"
+    },
+    "citations": [
+      "S07"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C038",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Delta",
+      "attribute": "inventory",
+      "value": 241,
+      "unit": "units"
+    },
+    "citations": [
+      "S07"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C039",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Delta",
+      "attribute": "warranty period",
+      "value": 240,
+      "unit": "units"
+    },
+    "citations": [
+      "S07"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C040",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Delta",
+      "attribute": "inventory",
+      "value": 240,
+      "unit": "units"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C041",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Delta",
+      "attribute": "inventory",
+      "value": 240,
+      "unit": "units"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C042",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Delta",
+      "attribute": "inventory",
+      "value": 240,
+      "unit": "units"
+    },
+    "citations": [
+      "S08"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C043",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Echo",
+      "attribute": "delivery time",
+      "value": 4,
+      "unit": "days"
+    },
+    "citations": [
+      "S08"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C044",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Echo",
+      "attribute": "delivery time",
+      "value": 5,
+      "unit": "days"
+    },
+    "citations": [
+      "S08"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C045",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Echo",
+      "attribute": "warranty period",
+      "value": 4,
+      "unit": "days"
+    },
+    "citations": [
+      "S08"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C046",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Echo",
+      "attribute": "delivery time",
+      "value": 4,
+      "unit": "days"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C047",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Echo",
+      "attribute": "delivery time",
+      "value": 4,
+      "unit": "days"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C048",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Echo",
+      "attribute": "delivery time",
+      "value": 4,
+      "unit": "days"
+    },
+    "citations": [
+      "S09"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C049",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Foxtrot",
+      "attribute": "capacity",
+      "value": 600,
+      "unit": "units"
+    },
+    "citations": [
+      "S09"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C050",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Foxtrot",
+      "attribute": "capacity",
+      "value": 601,
+      "unit": "units"
+    },
+    "citations": [
+      "S09"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C051",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Foxtrot",
+      "attribute": "warranty period",
+      "value": 600,
+      "unit": "units"
+    },
+    "citations": [
+      "S09"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C052",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Foxtrot",
+      "attribute": "capacity",
+      "value": 600,
+      "unit": "units"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C053",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Foxtrot",
+      "attribute": "capacity",
+      "value": 600,
+      "unit": "units"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C054",
+    "category": "operations",
+    "claim": {
+      "entity": "Warehouse Foxtrot",
+      "attribute": "capacity",
+      "value": 600,
+      "unit": "units"
+    },
+    "citations": [
+      "S10"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C055",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Iris",
+      "attribute": "battery capacity",
+      "value": 4500,
+      "unit": "mAh"
+    },
+    "citations": [
+      "S10"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C056",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Iris",
+      "attribute": "battery capacity",
+      "value": 4501,
+      "unit": "mAh"
+    },
+    "citations": [
+      "S10"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C057",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Iris",
+      "attribute": "warranty period",
+      "value": 4500,
+      "unit": "mAh"
+    },
+    "citations": [
+      "S10"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C058",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Iris",
+      "attribute": "battery capacity",
+      "value": 4500,
+      "unit": "mAh"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C059",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Iris",
+      "attribute": "battery capacity",
+      "value": 4500,
+      "unit": "mAh"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C060",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Iris",
+      "attribute": "battery capacity",
+      "value": 4500,
+      "unit": "mAh"
+    },
+    "citations": [
+      "S11"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C061",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Jade",
+      "attribute": "memory",
+      "value": 16,
+      "unit": "GB"
+    },
+    "citations": [
+      "S11"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C062",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Jade",
+      "attribute": "memory",
+      "value": 17,
+      "unit": "GB"
+    },
+    "citations": [
+      "S11"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C063",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Jade",
+      "attribute": "warranty period",
+      "value": 16,
+      "unit": "GB"
+    },
+    "citations": [
+      "S11"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C064",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Jade",
+      "attribute": "memory",
+      "value": 16,
+      "unit": "GB"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C065",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Jade",
+      "attribute": "memory",
+      "value": 16,
+      "unit": "GB"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C066",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Jade",
+      "attribute": "memory",
+      "value": 16,
+      "unit": "GB"
+    },
+    "citations": [
+      "S12"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C067",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Kite",
+      "attribute": "storage",
+      "value": 512,
+      "unit": "GB"
+    },
+    "citations": [
+      "S12"
+    ],
+    "expected_label": "supported",
+    "expected_citation_status": "supported"
+  },
+  {
+    "id": "C068",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Kite",
+      "attribute": "storage",
+      "value": 513,
+      "unit": "GB"
+    },
+    "citations": [
+      "S12"
+    ],
+    "expected_label": "contradicted",
+    "expected_citation_status": "contradicted"
+  },
+  {
+    "id": "C069",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Kite",
+      "attribute": "warranty period",
+      "value": 512,
+      "unit": "GB"
+    },
+    "citations": [
+      "S12"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  },
+  {
+    "id": "C070",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Kite",
+      "attribute": "storage",
+      "value": 512,
+      "unit": "GB"
+    },
+    "citations": [
+      "UNKNOWN"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "unknown"
+  },
+  {
+    "id": "C071",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Kite",
+      "attribute": "storage",
+      "value": 512,
+      "unit": "GB"
+    },
+    "citations": [],
+    "expected_label": "insufficient",
+    "expected_citation_status": "missing"
+  },
+  {
+    "id": "C072",
+    "category": "technology",
+    "claim": {
+      "entity": "Device Kite",
+      "attribute": "storage",
+      "value": 512,
+      "unit": "GB"
+    },
+    "citations": [
+      "S01"
+    ],
+    "expected_label": "insufficient",
+    "expected_citation_status": "irrelevant"
+  }
+]

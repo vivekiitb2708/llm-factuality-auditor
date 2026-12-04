@@ -1,0 +1,1182 @@
+{
+  "summary": {
+    "cases": 72,
+    "label_correct": 72,
+    "citation_correct": 72,
+    "label_accuracy": 1.0,
+    "citation_accuracy": 1.0,
+    "labels": {
+      "supported": 12,
+      "contradicted": 12,
+      "insufficient": 48
+    }
+  },
+  "confusion_matrix": {
+    "supported": {
+      "supported": 12,
+      "contradicted": 0,
+      "insufficient": 0,
+      "conflicting": 0
+    },
+    "contradicted": {
+      "supported": 0,
+      "contradicted": 12,
+      "insufficient": 0,
+      "conflicting": 0
+    },
+    "insufficient": {
+      "supported": 0,
+      "contradicted": 0,
+      "insufficient": 48,
+      "conflicting": 0
+    },
+    "conflicting": {
+      "supported": 0,
+      "contradicted": 0,
+      "insufficient": 0,
+      "conflicting": 0
+    }
+  },
+  "results": [
+    {
+      "id": "C001",
+      "category": "science",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S01",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S01"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C002",
+      "category": "science",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S01",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S01"
+      ]
+    },
+    {
+      "id": "C003",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S01",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C004",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C005",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C006",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S02",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C007",
+      "category": "science",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S02",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S02"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C008",
+      "category": "science",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S02",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S02"
+      ]
+    },
+    {
+      "id": "C009",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S02",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C010",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C011",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C012",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S03",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C013",
+      "category": "science",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S03",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S03"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C014",
+      "category": "science",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S03",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S03"
+      ]
+    },
+    {
+      "id": "C015",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S03",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C016",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C017",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C018",
+      "category": "science",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S04",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C019",
+      "category": "finance",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S04",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S04"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C020",
+      "category": "finance",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S04",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S04"
+      ]
+    },
+    {
+      "id": "C021",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S04",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C022",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C023",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C024",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S05",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C025",
+      "category": "finance",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S05",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S05"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C026",
+      "category": "finance",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S05",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S05"
+      ]
+    },
+    {
+      "id": "C027",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S05",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C028",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C029",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C030",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S06",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C031",
+      "category": "finance",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S06",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S06"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C032",
+      "category": "finance",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S06",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S06"
+      ]
+    },
+    {
+      "id": "C033",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S06",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C034",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C035",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C036",
+      "category": "finance",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S07",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C037",
+      "category": "operations",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S07",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S07"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C038",
+      "category": "operations",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S07",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S07"
+      ]
+    },
+    {
+      "id": "C039",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S07",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C040",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C041",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C042",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S08",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C043",
+      "category": "operations",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S08",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S08"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C044",
+      "category": "operations",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S08",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S08"
+      ]
+    },
+    {
+      "id": "C045",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S08",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C046",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C047",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C048",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S09",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C049",
+      "category": "operations",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S09",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S09"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C050",
+      "category": "operations",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S09",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S09"
+      ]
+    },
+    {
+      "id": "C051",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S09",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C052",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C053",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C054",
+      "category": "operations",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S10",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C055",
+      "category": "technology",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S10",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S10"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C056",
+      "category": "technology",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S10",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S10"
+      ]
+    },
+    {
+      "id": "C057",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S10",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C058",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C059",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C060",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S11",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C061",
+      "category": "technology",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S11",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S11"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C062",
+      "category": "technology",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S11",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S11"
+      ]
+    },
+    {
+      "id": "C063",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S11",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C064",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C065",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C066",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S12",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C067",
+      "category": "technology",
+      "expected_label": "supported",
+      "expected_citation_status": "supported",
+      "label": "supported",
+      "citation_status": "supported",
+      "citations": [
+        {
+          "id": "S12",
+          "status": "supported"
+        }
+      ],
+      "supporting_sources": [
+        "S12"
+      ],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C068",
+      "category": "technology",
+      "expected_label": "contradicted",
+      "expected_citation_status": "contradicted",
+      "label": "contradicted",
+      "citation_status": "contradicted",
+      "citations": [
+        {
+          "id": "S12",
+          "status": "contradicted"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": [
+        "S12"
+      ]
+    },
+    {
+      "id": "C069",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S12",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C070",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "unknown",
+      "label": "insufficient",
+      "citation_status": "unknown",
+      "citations": [
+        {
+          "id": "UNKNOWN",
+          "status": "unknown"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C071",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "missing",
+      "label": "insufficient",
+      "citation_status": "missing",
+      "citations": [],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    },
+    {
+      "id": "C072",
+      "category": "technology",
+      "expected_label": "insufficient",
+      "expected_citation_status": "irrelevant",
+      "label": "insufficient",
+      "citation_status": "irrelevant",
+      "citations": [
+        {
+          "id": "S01",
+          "status": "irrelevant"
+        }
+      ],
+      "supporting_sources": [],
+      "contradicting_sources": []
+    }
+  ]
+}
